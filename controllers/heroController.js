@@ -1,4 +1,4 @@
-import Hero from "../models/Hero.js";
+import Hero from "../models/hero.js";
 import cloudinary from "../config/cloudinary.js";
 import fs from "fs";
 
